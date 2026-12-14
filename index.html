@@ -61,7 +61,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .logo img{height:46px;width:auto}
 .logo .txt{display:none;font-family:var(--disp);font-size:1.45rem;color:var(--deep);line-height:1}
 .logo .txt small{display:block;font:600 .62rem var(--sans);letter-spacing:.2em;color:var(--gold);margin-top:3px}
-nav ul{display:flex;gap:24px;list-style:none}
+nav ul{display:flex;gap:20px;list-style:none}
 nav a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink2);padding:6px 0;border-bottom:2px solid transparent}
 nav a:hover{color:var(--teal);border-color:var(--gold)}
 .menu-btn{display:none;background:none;border:0;cursor:pointer;color:var(--deep);width:44px;height:44px}
@@ -82,7 +82,7 @@ nav a:hover{color:var(--teal);border-color:var(--gold)}
  </a>
  <nav id="nav" aria-label="Main"><ul>
   <li><a href="#treatments">Treatments</a></li><li><a href="#doctors">Specialists</a></li>
-  <li><a href="#about">About</a></li><li><a href="#membership">Membership</a></li><li><a href="#reviews">Reviews</a></li>
+  <li><a href="#about">About</a></li><li><a href="#membership">Membership</a></li><li><a href="#blog">Blog</a></li><li><a href="#reviews">Reviews</a></li>
   <li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></nav>
  <a class="btn b-teal hdr-cta" href="#book">Book appointment</a>
  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -500,6 +500,59 @@ nav a:hover{color:var(--teal);border-color:var(--gold)}
  </div>
 </div></section>
 
+<!-- ============ AYURVEDIC ORAL CARE ============ -->
+<style>
+#ayur{background:linear-gradient(180deg,#f7f3e8,#fbf8f0)}
+#ayur .kicker{color:#7a6a2c}#ayur .kicker::before{background:#8aa05a}
+.ay-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ay{background:#fff;border:1px solid #ebe3cf;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.ay .ah{display:flex;gap:14px;align-items:center}
+.ay .ah span.ic{width:60px;height:60px;flex:none;border-radius:18px;background:#eef2df;display:grid;place-items:center}
+.ay .ah svg{width:40px;height:40px}
+.ay h3{font-size:1.35rem;color:#3d4a1e;line-height:1.15}
+.ay h3 small{display:block;font:500 .78rem var(--sans);color:#8a7a45;margin-top:3px}
+.ay p{font-size:.9rem;color:var(--ink2)}
+.ay .ev{background:#f5f8ee;border-radius:12px;padding:10px 12px;font-size:.84rem;color:#4b5a2a}
+.ay .ev b{color:#3d4a1e}
+.ay .how{font-size:.84rem;color:var(--muted)}
+.ay-note{margin-top:28px;display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #ebe3cf;border-left:5px solid #8aa05a;border-radius:16px;padding:18px 20px;font-size:.92rem;color:var(--ink2)}
+@media(max-width:960px){.ay-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ay-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="ayur"><div class="wrap">
+ <div class="sec-head"><div><p class="kicker">Ayurvedic oral care</p><h2>Traditional wisdom,<br>used the safe way</h2></div>
+ <p class="lead">Many Indian families grew up with oil pulling, neem and tongue scraping. Here's what each one does, what the research says, and how to use it alongside modern dental care.</p></div>
+ <div class="ay-grid" id="ayGrid"></div>
+ <div class="ay-note"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8aa05a" stroke-width="2" style="flex:none"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+  <span><b>Use these with brushing and check-ups, not instead of them.</b> Traditional remedies can support daily care but can't treat cavities, infections or gum disease. If you have pain, swelling or bleeding that lasts more than a few days, please see a dentist.</span></div>
+</div></section>
+
+<!-- ============ DENTAL HEALTH LIBRARY (blog) ============ -->
+<style>
+.lib-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.lib-tools input{flex:1 1 260px;padding:13px 16px 13px 44px;border-radius:999px;border:1.5px solid var(--line);font:500 16px var(--sans);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2311665e' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='M13 13l4 4'/%3E%3C/svg%3E") no-repeat 16px center}
+.lib-cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.post{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+.post:hover{transform:translateY(-3px);box-shadow:var(--sh);border-color:var(--teal2)}
+.post .pt{font-size:.72rem;font-weight:700;color:var(--gold);letter-spacing:.03em}
+.post h3{font-family:var(--sans);font-weight:600;font-size:1.02rem;line-height:1.35;color:var(--deep)}
+.post p{font-size:.86rem;color:var(--muted);flex:1}
+.post .rd{font-size:.84rem;font-weight:600;color:var(--teal)}
+.lib-more{display:flex;justify-content:center;margin-top:26px}
+.lib-count{font-size:.86rem;color:var(--muted)}
+@media(max-width:960px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.posts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="blog"><div class="wrap">
+ <div class="sec-head"><div><p class="kicker">Dental health library</p><h2>Articles from our specialists</h2></div>
+ <p class="lead">Plain-language guides written by the Maark team on everything from implants to children's teeth.</p></div>
+ <div class="lib-tools"><input id="libQ" type="search" placeholder="Search articles, e.g. implants, gums, kids" aria-label="Search articles"><span class="lib-count" id="libCount"></span></div>
+ <div class="lib-cats" id="libCats"></div>
+ <div class="posts" id="posts"></div>
+ <div class="lib-more"><button class="btn b-line" id="libMore" style="color:var(--deep)">Show more articles</button></div>
+</div></section>
+
 <!-- ============ REVIEWS ============ -->
 <style>
 #reviews{background:var(--ice);overflow:hidden}
@@ -683,7 +736,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #1d4544;padding-top:20px;font
  <div><h4>Maark Dental Specialities</h4><p>A specialist dental clinic in Khajaguda, Gachibowli, Hyderabad. We craft smiles, not just fix them.</p>
   <p style="margin-top:12px">Mon–Sat 11 AM – 7 PM · Sunday closed</p></div>
  <div><h4>Treatments</h4><div id="fTreat"></div></div>
- <div><h4>Clinic</h4><a href="#about">About</a><a href="#doctors">Specialists</a><a href="#membership">Membership</a><a href="#health">Dental health guide</a><a href="#ages">Care by age</a><a href="#learn">Watch &amp; learn</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#book">Book appointment</a></div>
+ <div><h4>Clinic</h4><a href="#about">About</a><a href="#doctors">Specialists</a><a href="#membership">Membership</a><a href="#health">Dental health guide</a><a href="#ages">Care by age</a><a href="#learn">Watch &amp; learn</a><a href="#ayur">Ayurvedic care</a><a href="#blog">Blog</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#book">Book appointment</a></div>
  <div><h4>Follow</h4><a href="https://www.instagram.com/maarkdentalspecialities/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61553999953640" target="_blank" rel="noopener">Facebook</a><a href="https://maps.app.goo.gl/xqckNyPDKFZuoYYo9" target="_blank" rel="noopener">Google Maps</a></div>
  <div class="copy"><span>© <span id="yr"></span> Maark Dental Specialities. All rights reserved.</span><span>+91 98829 38829 · info@maarkdental.com</span></div>
 </div></footer>
@@ -887,7 +940,7 @@ const renderD = tag => {
     </article>`).join("");
 };
 $("#dFilters").addEventListener("click", e => { const c = e.target.closest(".chip"); if (!c) return;
-  document.querySelectorAll(".chip").forEach(x => x.classList.remove("on")); c.classList.add("on"); renderD(c.dataset.tag); });
+  $("#dFilters").querySelectorAll(".chip").forEach(x => x.classList.remove("on")); c.classList.add("on"); renderD(c.dataset.tag); });
 $("#dGrid").addEventListener("click", e => { const b = e.target.closest("[data-doc]"); if (b) { $("#bkD").value = b.dataset.doc; updBook(); } });
 renderD("All");
 
@@ -1059,6 +1112,114 @@ document.querySelectorAll(".vid").forEach(card => {
     vo.observe(card); svg.setAttribute("data-s", 0); cap.innerHTML = caps[0];
   } else go(0);
 });
+
+/* ---------- Ayurvedic oral care ---------- */
+const LEAF = c => `<svg viewBox="0 0 48 48" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round">`;
+const AYUR = [
+  { t:"Oil pulling", s:"Gandusha / Kavala", icon:LEAF("#7a8a3a")+'<path d="M24 8c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z" fill="#f3e7b5"/><path d="M19 32a5 5 0 0 0 5 5"/></svg>',
+    what:"Swishing a spoonful of coconut or sesame oil around the mouth for a few minutes, usually in the morning.",
+    ev:"Small studies suggest it can reduce plaque and bad breath. It does not replace brushing or flossing.",
+    how:"Swish 1 tablespoon for 5–10 minutes, spit into the bin (not the sink), rinse, then brush." },
+  { t:"Neem", s:"Neem datun & neem toothpaste", icon:LEAF("#4f7a2a")+'<path d="M10 38L38 10"/><path d="M20 28c-6-2-8-8-6-12 6 0 10 4 8 12zM28 20c2-6 8-8 12-6 0 6-4 10-12 8z" fill="#d7e6b8"/></svg>',
+    what:"Neem twigs (datun) have been chewed as natural toothbrushes for centuries; neem is also used in toothpastes.",
+    ev:"Neem has natural antibacterial properties, and research supports chewing sticks for plaque removal.",
+    how:"Prefer a neem fluoride toothpaste. If using datun, chew the end into soft bristles and don't scrub the gums hard." },
+  { t:"Tongue scraping", s:"Jihwa Nirlekhana", icon:LEAF("#7a6a2c")+'<path d="M12 18c0 12 6 20 12 20s12-8 12-20" fill="#f6c9c3"/><path d="M10 14q14-8 28 0"/></svg>',
+    what:"Gently scraping the tongue from back to front each morning with a copper or steel scraper.",
+    ev:"Removing the tongue coating is one of the most effective ways to reduce bad breath.",
+    how:"Scrape 5–7 times with light pressure, rinsing the scraper between strokes." },
+  { t:"Triphala rinse", s:"Amalaki, Haritaki, Bibhitaki", icon:LEAF("#8a5a2a")+'<circle cx="16" cy="28" r="7" fill="#e8d9a8"/><circle cx="30" cy="22" r="7" fill="#d9c27a"/><circle cx="30" cy="36" r="6" fill="#c9a85a"/></svg>',
+    what:"A mouth rinse made from the classic three-fruit Ayurvedic blend.",
+    ev:"Some clinical studies found triphala rinses reduced plaque and gum inflammation, similar to standard mouthwashes.",
+    how:"Use a ready-made triphala mouthwash, or ask your dentist before making it at home." },
+  { t:"Clove oil", s:"Lavanga taila", icon:LEAF("#6a3a1a")+'<path d="M24 40V20"/><path d="M24 20c-4-2-6-6-4-10 4 0 6 4 4 10zM24 20c4-2 6-6 4-10-4 0-6 4-4 10z" fill="#c98a5a"/><path d="M18 26h12"/></svg>',
+    what:"A traditional remedy for toothache. Clove oil contains eugenol, which dentists also use.",
+    ev:"Eugenol has a numbing, soothing effect, but it only eases pain for a short while.",
+    how:"Dab a tiny amount on cotton near the sore tooth for temporary relief, then book a visit. Pain means something needs treating." },
+  { t:"Sattvic diet for teeth", s:"Food as preventive care", icon:LEAF("#11665e")+'<path d="M10 26h28a14 14 0 0 1-28 0z" fill="#e7f3f0"/><path d="M16 20c0-4 3-4 3-8M24 20c0-4 3-4 3-8M32 20c0-4 3-4 3-8"/></svg>',
+    what:"Fresh vegetables, fruit, nuts and dairy, with fewer sweets and refined, sticky foods.",
+    ev:"Less sugar and fewer between-meal snacks is one of the strongest ways to prevent cavities.",
+    how:"End meals with a piece of paneer, cheese or a crunchy vegetable, and rinse with water after sweets." }
+];
+$("#ayGrid").innerHTML = AYUR.map(a => `<article class="ay"><div class="ah"><span class="ic">${a.icon}</span><h3>${a.t}<small>${a.s}</small></h3></div>
+  <p>${a.what}</p><div class="ev"><b>What the evidence says:</b> ${a.ev}</div><p class="how"><b>How to use:</b> ${a.how}</p></article>`).join("");
+
+/* ---------- dental health library (clinic articles) ---------- */
+const BLOG_BASE = "https://maarkdentalspecialities.com/blogs/";
+const POSTS = [
+ ["Bleeding While Brushing Around the Dental Implant? Understanding Peri-Implantitis","bleeding-around-dental-implant-and-periimplantitis","Implants","Why gums bleed around an implant and what it can mean."],
+ ["Can Teeth Alignment Improve After a Child Stops Thumb Sucking?","teeth-alignment-after-thumb-sucking-in-children","Kids","Whether teeth settle back once the habit stops."],
+ ["Wisdom Tooth Extraction Recovery: What to Eat and What to Avoid","wisdom-tooth-extraction-recovery-foods-to-eat-and-avoid","Surgery","Food tips for healing well after wisdom tooth removal."],
+ ["Does Professional Dental Cleaning Damage Tooth Enamel?","does-professional-dental-cleaning-damage-tooth-enamel","Prevention","A common worry about cleanings, answered."],
+ ["Temporary vs Permanent Dental Crowns: What's the Difference?","temporary-vs-permanent-dental-crowns-explained","Restorative","How the two types of crown differ in use, care and materials."],
+ ["Dental Erosion: Causes, Prevention and Ways to Protect Tooth Enamel","dental-erosion-causes-prevention-and-tooth-enamel","Prevention","What wears enamel away and how to protect it."],
+ ["Thumb Sucking in Children: How Does It Affect Teeth Alignment?","thumb-sucking-in-children-and-teeth-alignment-effects","Kids","Effects, warning signs and treatment options."],
+ ["Tooth Extraction and Implant Placement on the Same Day: Who Is Eligible?","tooth-extraction-and-implant-placement-same-day","Implants","Who can have an implant on the day a tooth is removed."],
+ ["Dental Plaque: Causes, Effects and Ways to Maintain Better Oral Health","dental-plaque-causes-effects-and-oral-health-tips","Prevention","How plaque forms and the habits that keep it under control."],
+ ["When Are Orthodontic Treatments Recommended? Signs, Indications, and What to Expect","when-are-orthodontic-treatments-recommended","Braces & aligners","Signs that braces or aligners may help."],
+ ["Benefits of Laser Dental Treatment for Modern Oral Care","benefits-of-laser-dental-treatment-for-modern-oral-care","Gums & laser","Why laser treatment can mean less discomfort and faster healing."],
+ ["Dental Bridge Care Tips for Long-Lasting Results, Best Practices and Maintenance","dental-bridge-care-tips-for-long-lasting-results-best-practices-and-maintenance-40684","Restorative","Cleaning and caring for a bridge."],
+ ["Daily Oral Hygiene Tips for Strong Teeth and Healthy Gums","daily-oral-hygiene-tips-for-strong-teeth-and-healthy-gums-40051","Prevention","Brushing, flossing and diet habits that work."],
+ ["Are Energy Drinks Worse Than Soft Drinks For Your Teeth?","are-energy-drinks-worse-than-soft-drinks-for-your-teeth-38879","Prevention","How sugary and acidic drinks affect teeth."],
+ ["Why Teeth Shift With Age and How to Prevent It","why-teeth-shift-with-age-and-how-to-prevent-it-37941","Braces & aligners","Why teeth move over time and how to keep them in place."],
+ ["Why Regular Dental Checkups Keep Your Smile Healthy","why-regular-dental-checkups-keep-your-smile-healthy-37487","Prevention","What routine visits catch early."],
+ ["Laser Dentistry: A Modern Alternative to Traditional Flap Surgery","laser-dentistry-a-modern-alternative-to-traditional-flap-surgery-36495","Gums & laser","Laser gum treatment compared with conventional surgery."],
+ ["Everyday Habits That Are Quietly Damaging Your Teeth","everyday-habits-that-are-quietly-damaging-your-teeth-35897","Prevention","Common habits that harm teeth, and how to stop them."],
+ ["Poor Oral Habits: Are They Damaging Your Smile?","poor-oral-habits-are-they-damaging-your-smile-34995","Prevention","Habits that cause damage over time."],
+ ["Why Are My Teeth Looking Longer Than Before?","why-are-my-teeth-looking-longer-than-before-33712","Gums & laser","What gum recession is and why it happens."],
+ ["Why Does Food Keep Getting Stuck Between My Teeth?","why-does-food-keep-getting-stuck-between-my-teeth-32911","Gums & laser","Causes of food trapping between teeth."],
+ ["Food Impaction: The Hidden Cause of Gum Problems and How to Prevent It","food-impaction-the-hidden-cause-of-gum-problems-and-how-to-prevent-it-31904","Gums & laser","How trapped food leads to gum problems."],
+ ["Black Triangles Between Teeth: Causes, Concerns, and Solutions","black-triangles-between-teeth-causes-concerns-and-solutions-31807","Cosmetic","Gaps near the gumline and how they're treated."],
+ ["Loose Teeth in Adults: Causes, Treatment & Prevention","loose-teeth-in-adults-causes-treatment-prevention-30192","Gums & laser","Why adult teeth loosen and what can be done."],
+ ["Understanding Tooth Abrasion and Its Prevention","understanding-tooth-abrasion-and-its-prevention-29722","Prevention","Wear on tooth surfaces and how to avoid it."],
+ ["Mandibular Fractures: Location, Frequency, and Consequences","mandibular-fractures-location-frequency-and-consequences","Surgery & TMJ","Lower jaw fractures explained."],
+ ["Root Causes of Malocclusion: Understanding Dental Misalignment","root-causes-of-malocclusion-understanding-dental-misalignment","Braces & aligners","What causes a misaligned bite."],
+ ["Benefits of Fluoride Therapy: How It Protects Your Teeth and Improves Oral Health","benefits-of-fluoride-therapy-how-it-protects-your-teeth-and-improves-oral-health","Kids","How fluoride strengthens teeth."],
+ ["When are Space Maintainers Needed? A Guide for Parents and Caregivers","when-are-space-maintainers-needed-a-guide-for-parents-and-caregivers","Kids","Holding space after a baby tooth is lost early."],
+ ["When Do You Need a Tooth Filling vs a Crown?","when-do-you-need-a-tooth-filling-vs-a-crown","Restorative","How dentists choose between a filling and a crown."],
+ ["Achieving a Beautiful Smile with Invisible Braces: What to Expect","achieving-a-beautiful-smile-with-invisible-braces-what-to-expect","Braces & aligners","What treatment with clear aligners involves."],
+ ["Dental Implants: Benefits, Procedure, Risks, and Aftercare Explained","dental-implants-benefits-procedure-risks-and-aftercare-explained","Implants","A complete overview of implant treatment."],
+ ["How Dental Implants Improve Quality of Life","how-dental-implants-improve-quality-of-life","Implants","How implants help with eating, speaking and confidence."],
+ ["Why Invisalign is the Best Option for Adults Seeking Straighter Teeth","why-invisalign-is-the-best-option-for-adults-seeking-straighter-teeth","Braces & aligners","Clear aligners for adults."],
+ ["Top 5 Reasons to Visit Your Dentist Regularly","top-5-reasons-to-visit-your-dentist-regularly","Prevention","Why regular visits matter."],
+ ["Understanding the Dental Plaque & Tartar Buildup Cycle","understanding-the-dental-plaque-tartar-buildup-cycle","Prevention","How soft plaque hardens into tartar."],
+ ["Laser Depigmentation of Gums: Procedure, Benefits, and Aftercare","laser-depigmentation-of-gums-procedure-benefits-and-aftercare","Cosmetic","Laser treatment for dark patches on the gums."],
+ ["Understanding TMJ Disorder: Symptoms, Causes, and Effective Treatments","understanding-tmj-disorder-symptoms-causes-and-effective-treatments","Surgery & TMJ","Jaw joint pain, clicking and its treatment."],
+ ["Oral Tumor Symptoms: When to Seek Medical Attention","oral-tumor-symptoms-when-to-seek-medical-attention","Surgery & TMJ","Warning signs that need checking."],
+ ["What is Gum Grafting? A Comprehensive Guide to Restoring Your Smile","what-is-gum-grafting-a-comprehensive-guide-to-restoring-your-smile","Gums & laser","How gum grafting treats recession."],
+ ["Understanding Orthognathic Surgeries: Solutions for Facial Deformities","understanding-orthognathic-surgeries-solutions-for-facial-deformities","Surgery & TMJ","Corrective jaw surgery explained."],
+ ["Pulpotomy for Kids: Everything Parents Need to Know About Dental Health","pulpotomy-for-kids-everything-parents-need-to-know-about-dental-health","Kids","A gentle treatment to save a child's decayed tooth."],
+ ["How to Achieve a Brighter Smile: A Comprehensive Guide to Teeth Whitening","how-to-achieve-a-brighter-smile-a-comprehensive-guide-to-teeth-whitening","Cosmetic","Options for whiter teeth."],
+ ["How Sedation Dentistry Transforms Your Dental Experience – Complete Guide!","how-sedation-dentistry-transforms-your-dental-experience-complete-guide","Comfort","Sedation options for anxious patients."],
+ ["What is Dry Mouth? Understanding Its Causes, Symptoms, and Solutions!","what-is-dry-mouth-understanding-its-causes-symptoms-and-solutions","Prevention","Why dry mouth happens and how to manage it."],
+ ["Dental Implants: A Comprehensive Guide for Patients","dental-implants-a-comprehensive-guide-for-patients","Implants","An implant guide for patients."],
+ ["Missing Teeth? A Bridge Can Help","missing-teeth-a-bridge-can-help","Restorative","How a bridge replaces missing teeth."],
+ ["Removable Partial Dentures: A Comprehensive Guide for Patients","removable-partial-dentures-a-comprehensive-guide-for-patients","Restorative","What partial dentures are and how to care for them."],
+ ["Understanding Mandibular Fractures – Causes, Symptoms, and Treatment","understanding-mandibular-fractures-causes-symptoms-and-treatment","Surgery & TMJ","Causes and treatment of a broken jaw."],
+ ["Understanding Malocclusion: Causes, Symptoms, and Treatments","understanding-malocclusion-causes-symptoms-and-treatments","Braces & aligners","What a bad bite is and how it's corrected."],
+ ["What You Should Know About Periodontal Surgery?","what-you-should-know-about-periodontal-surgery","Gums & laser","When gum surgery is needed and what happens."],
+ ["Smile Correction: Boosting Confidence and Dental Health","smile-correction-boosting-confidence-and-dental-health","Cosmetic","Fixing smile imperfections."],
+ ["Dentures: Restoring Your Smile with Confidence","dentures-restoring-your-smile-with-confidence","Restorative","Modern dentures explained."],
+ ["Straighten Your Smile Discreetly: A Guide to Invisible Aligners","straighten-your-smile-discreetly-a-guide-to-invisible-aligners","Braces & aligners","A guide to invisible aligners."],
+ ["Understanding Periodontitis: A Comprehensive Guide to Gum Disease","understanding-periodontitis-a-comprehensive-guide-to-gum-disease","Gums & laser","Gum disease, its stages and treatment."],
+ ["Understanding Dental Caries: Causes, Prevention, and Treatment","understanding-dental-caries-causes-prevention-and-treatment","Prevention","How cavities form and how to prevent them."],
+ ["Dental Implants: The Gateway to a Confident Smile","dental-implants-the-gateway-to-a-confident-smile","Implants","Implants as a long-term tooth replacement."]
+];
+const cats = ["All", ...[...new Set(POSTS.map(p => p[2]))].sort()];
+let libCat = "All", libShown = 9;
+$("#libCats").innerHTML = cats.map((c,i) => `<button class="chip${i?"":" on"}" data-c="${c}">${c}</button>`).join("");
+const renderLib = () => {
+  const q = $("#libQ").value.trim().toLowerCase();
+  const list = POSTS.filter(p => (libCat === "All" || p[2] === libCat) && (!q || (p[0]+" "+p[3]+" "+p[2]).toLowerCase().includes(q)));
+  $("#posts").innerHTML = list.slice(0, libShown).map(([t,s,c,b]) => `<a class="post" href="${BLOG_BASE}${s}/" target="_blank" rel="noopener"><span class="pt">${c}</span><h3>${esc(t)}</h3><p>${esc(b)}</p><span class="rd">Read article →</span></a>`).join("") || `<p class="lib-count">No articles match that search.</p>`;
+  $("#libCount").textContent = `${list.length} article${list.length===1?"":"s"}`;
+  $("#libMore").style.display = list.length > libShown ? "" : "none";
+};
+$("#libCats").addEventListener("click", e => { const b = e.target.closest("[data-c]"); if (!b) return;
+  $("#libCats").querySelectorAll(".chip").forEach(x => x.classList.remove("on")); b.classList.add("on"); libCat = b.dataset.c; libShown = 9; renderLib(); });
+$("#libQ").addEventListener("input", () => { libShown = 9; renderLib(); });
+$("#libMore").addEventListener("click", () => { libShown += 9; renderLib(); });
+renderLib();
 
 /* FAQ */
 $("#faqList").innerHTML = FAQS.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
